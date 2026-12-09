@@ -1,2 +1,4 @@
 -r requirements.txt
 gradio>=6,<7
+pypdf>=5,<8
+sounddevice>=0.5,<0.6
